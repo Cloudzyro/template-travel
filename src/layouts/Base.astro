@@ -35,7 +35,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -81,7 +81,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
             }
           </ul>
         </nav>
-        <a class="btn btn-primary btn-sm" href="/inquire">Inquire</a>
+        <a class="btn btn-primary btn-sm" href="/inquire">Enquire</a>
       </div>
     </header>
     <main id="main">
@@ -91,7 +91,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
       <div class="wrap grid">
         <div>
           <p class="f-name">{site.name}</p>
-          <p class="muted">{site.tagline}. Twelve travelers at most.</p>
+          <p class="muted">{site.tagline}. Twelve travellers at most.</p>
         </div>
         <div>
           <h2>Talk to us</h2>
@@ -107,7 +107,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
           <h2>Pages</h2>
           <ul>
             {site.nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
-            <li><a href="/inquire">Inquire</a></li>
+            <li><a href="/inquire">Enquire</a></li>
           </ul>
         </div>
       </div>

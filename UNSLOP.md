@@ -15,7 +15,7 @@ No gradients on chrome, glows, gradient text, emoji, pill badges, uppercase trac
 ## Direction
 
 - Product: a small-group walking and rail tour operator, for people choosing a journey, checking dates and asking about a place
-- Character: curious, unhurried, well organized
+- Character: curious, unhurried, well organised
 - World: paper maps, contour lines, rail timetables; map-paper neutrals with terracotta as the one accent, the color of a route drawn in pencil
 - Moments: the drawn topographic map with the route and its day stops, in the hero and beside every itinerary
 - Signature: the route line with numbered day dots, used on the maps and the day-by-day itinerary only

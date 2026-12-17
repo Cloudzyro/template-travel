@@ -20,7 +20,7 @@ const schema = {
   offers: t.departures.map((d) => ({
     "@type": "Offer",
     price: d.price,
-    priceCurrency: "USD",
+    priceCurrency: "GBP",
     availability: d.spaces > 0 ? "https://schema.org/InStock" : "https://schema.org/SoldOut",
     validFrom: d.date,
   })),
@@ -80,7 +80,7 @@ const schema = {
           <th scope="col">Dates</th>
           <th scope="col" class="r">Price per person</th>
           <th scope="col">Availability</th>
-          <th scope="col"><span class="sr">Inquire</span></th>
+          <th scope="col"><span class="sr">Enquire</span></th>
         </tr>
       </thead>
       <tbody>
@@ -94,7 +94,7 @@ const schema = {
               <td class:list={["tnum", { few: d.spaces > 0 && d.spaces <= 3 }]}>{spacesText(d.spaces)}</td>
               <td class="r">
                 <a class="btn btn-quiet btn-sm" href={`/inquire?tour=${t.slug}&date=${d.date}`}>
-                  {d.spaces === 0 ? "Join the waitlist" : "Inquire"}
+                  {d.spaces === 0 ? "Join the waitlist" : "Enquire"}
                   <span class="sr"> about {longDate(d.date)}</span>
                 </a>
               </td>
@@ -103,7 +103,7 @@ const schema = {
         }
       </tbody>
     </table>
-    <p class="muted small">Prices are per person sharing a twin or double room. Single rooms are $650 extra, subject to availability. A $500 deposit holds a place.</p>
+    <p class="muted small">Prices are per person sharing a twin or double room. Single rooms are £495 extra, subject to availability. A £400 deposit holds a place.</p>
   </section>
 
   <section class="wrap incl" aria-label="What's included">

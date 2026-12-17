@@ -5,12 +5,12 @@ export const site = {
   name: "Farline Journeys",
   tagline: "Small-group walking and rail journeys",
   description:
-    "Small-group walking and rail journeys in Scotland, the Dolomites, Portugal, Japan and Norway. Twelve travelers at most, a guide who lives there, and luggage that goes ahead without you.",
+    "Small-group walking and rail journeys in Scotland, the Dolomites, Portugal, Japan and Norway. Twelve travellers at most, a guide who lives there, and luggage that goes ahead without you.",
   email: "trips@farline.example",
-  phone: "(503) 555-0163",
-  phoneHref: "+15035550163",
-  address: { street: "418 Northrup Street, Suite 2", city: "Portland", region: "OR", postal: "97209", country: "US" },
-  hours: "Monday to Friday, 9 am to 5 pm Pacific",
+  phone: "0131 496 0163",
+  phoneHref: "+441314960163",
+  address: { street: "3 Dundas Street Lane", city: "Edinburgh", region: "Scotland", postal: "EH3 6QG", country: "GB" },
+  hours: "Monday to Friday, 9am to 5.30pm",
   nav: [
     { href: "/tours", label: "Tours" },
     { href: "/destinations", label: "Destinations" },
@@ -21,10 +21,10 @@ export const site = {
 export const hero = {
   title: "Walk the long way through places worth the time",
   intro:
-    "Small-group journeys on foot and by train, for twelve travelers at most. A guide who lives there, quiet inns, and your luggage sent ahead each morning.",
+    "Small-group journeys on foot and by train, for twelve travellers at most. A guide who lives there, quiet inns, and your luggage sent ahead each morning.",
 };
 
-// What the home page says about traveling with us
+// What the home page says about travelling with us
 export const principles = [
   { title: "Twelve at most", text: "Small enough for a family-run inn and a single table at dinner." },
   { title: "Guides who live there", text: "Each route is led by someone who walks it out of season too." },
@@ -82,7 +82,7 @@ export const tours: Tour[] = [
       "Luggage moved each day",
       "Train and ferry tickets on the route",
     ],
-    notIncluded: ["Flights to and from Scotland", "Travel insurance", "Drinks and 2 dinners"],
+    notIncluded: ["Travel to Fort William and home from Portree", "Travel insurance", "Drinks and 2 dinners"],
     itinerary: [
       { title: "Meet in Fort William", text: "Meet your guide and group at the inn at 5 pm, with a short walk along the loch before dinner.", stay: "Fort William" },
       { title: "Into Glen Nevis", text: "Up the glen past the waterfall at Steall, then back along the river to town.", walk: "14 km, 4.5 hours", stay: "Fort William" },
@@ -93,10 +93,10 @@ export const tours: Tour[] = [
       { title: "Portree", text: "A slow breakfast and goodbyes. Buses connect to Inverness for trains south.", stay: "Departure day" },
     ],
     departures: [
-      { date: "2027-05-16", price: 3890, spaces: 4 },
-      { date: "2027-06-06", price: 3990, spaces: 9 },
-      { date: "2027-09-05", price: 3890, spaces: 12 },
-      { date: "2027-09-19", price: 3790, spaces: 0 },
+      { date: "2027-05-16", price: 2955, spaces: 4 },
+      { date: "2027-06-06", price: 3025, spaces: 9 },
+      { date: "2027-09-05", price: 2955, spaces: 12 },
+      { date: "2027-09-19", price: 2875, spaces: 0 },
     ],
     route: [[90, 300], [150, 260], [230, 230], [300, 170], [370, 200], [440, 140], [510, 90]],
     terrain: 3,
@@ -131,9 +131,9 @@ export const tours: Tour[] = [
       { title: "Ortisei", text: "Breakfast and goodbyes. Buses run to Bolzano for trains to Verona and Venice.", stay: "Departure day" },
     ],
     departures: [
-      { date: "2027-06-27", price: 4650, spaces: 6 },
-      { date: "2027-07-18", price: 4790, spaces: 2 },
-      { date: "2027-08-29", price: 4790, spaces: 10 },
+      { date: "2027-06-27", price: 3525, spaces: 6 },
+      { date: "2027-07-18", price: 3635, spaces: 2 },
+      { date: "2027-08-29", price: 3635, spaces: 10 },
     ],
     route: [[80, 330], [170, 280], [250, 250], [320, 180], [400, 150], [470, 200], [520, 260], [540, 320]],
     terrain: 7,
@@ -166,10 +166,10 @@ export const tours: Tour[] = [
       { title: "Train to Porto", text: "The slow train down the river to Porto, arriving by early afternoon.", stay: "Departure day" },
     ],
     departures: [
-      { date: "2027-04-18", price: 2690, spaces: 8 },
-      { date: "2027-05-09", price: 2790, spaces: 11 },
-      { date: "2027-09-26", price: 2890, spaces: 3 },
-      { date: "2027-10-10", price: 2790, spaces: 7 },
+      { date: "2027-04-18", price: 2035, spaces: 8 },
+      { date: "2027-05-09", price: 2115, spaces: 11 },
+      { date: "2027-09-26", price: 2195, spaces: 3 },
+      { date: "2027-10-10", price: 2115, spaces: 7 },
     ],
     route: [[90, 220], [190, 250], [290, 210], [380, 240], [470, 200], [540, 230]],
     terrain: 11,
@@ -204,10 +204,10 @@ export const tours: Tour[] = [
       { title: "Kyoto", text: "A morning walk through the eastern hills with your guide, then the afternoon to yourself.", walk: "8 km, 3 hours", stay: "Departure day" },
     ],
     departures: [
-      { date: "2027-04-04", price: 5290, spaces: 1 },
-      { date: "2027-05-23", price: 5190, spaces: 8 },
-      { date: "2027-10-24", price: 5390, spaces: 12 },
-      { date: "2027-11-14", price: 5390, spaces: 6 },
+      { date: "2027-04-04", price: 4015, spaces: 1 },
+      { date: "2027-05-23", price: 3935, spaces: 8 },
+      { date: "2027-10-24", price: 4095, spaces: 12 },
+      { date: "2027-11-14", price: 4095, spaces: 6 },
     ],
     route: [[70, 300], [140, 250], [220, 220], [280, 260], [350, 210], [420, 250], [490, 150], [540, 90]],
     terrain: 5,
@@ -232,7 +232,7 @@ export const tours: Tour[] = [
     ],
     notIncluded: ["Flights to and from Norway", "Travel insurance", "Drinks and 1 dinner"],
     itinerary: [
-      { title: "Bergen", text: "Meet at the hotel at 5 pm and walk up the hill above the harbor before dinner.", stay: "Bergen" },
+      { title: "Bergen", text: "Meet at the hotel at 5 pm and walk up the hill above the harbour before dinner.", stay: "Bergen" },
       { title: "Train to Finse", text: "The railway climbs above the tree line to the highest station on the line, and an afternoon walk to the glacier's edge.", walk: "8 km, 3 hours", stay: "Finse" },
       { title: "Across the plateau", text: "A long day on the old navvy road beside the railway, past lakes still edged with snow.", walk: "18 km, 6 hours", stay: "Myrdal lodge" },
       { title: "Down the Flam valley", text: "Hairpins beside a waterfall, then down the green valley to the fjord.", walk: "20 km, 6 hours", stay: "Flam" },
@@ -240,9 +240,9 @@ export const tours: Tour[] = [
       { title: "Flam", text: "Breakfast and goodbyes. The mountain railway connects to trains for Oslo and Bergen.", stay: "Departure day" },
     ],
     departures: [
-      { date: "2027-06-20", price: 4190, spaces: 5 },
-      { date: "2027-07-11", price: 4290, spaces: 0 },
-      { date: "2027-08-08", price: 4290, spaces: 9 },
+      { date: "2027-06-20", price: 3175, spaces: 5 },
+      { date: "2027-07-11", price: 3255, spaces: 0 },
+      { date: "2027-08-08", price: 3255, spaces: 9 },
     ],
     route: [[70, 180], [180, 150], [300, 130], [400, 210], [470, 300], [540, 320]],
     terrain: 2,
@@ -255,7 +255,7 @@ export const howWeTravel = {
   sections: [
     {
       title: "Small groups",
-      text: "Twelve travelers at most, ten in the Dolomites. We confirm a departure once six people have booked, and tell you at least 60 days before if one can't run.",
+      text: "Twelve travellers at most, ten in the Dolomites. We confirm a departure once six people have booked, and tell you at least 60 days before if one can't run.",
     },
     {
       title: "Levels, honestly",
@@ -267,11 +267,11 @@ export const howWeTravel = {
     },
     {
       title: "Getting there",
-      text: "Flights aren't included, so you can use your own miles and arrive early. Each tour page says where it starts and ends, and the nearest airport and station.",
+      text: "Flights and trains to the start aren't included, so you can use your own air miles, take the train from London or arrive early. Each tour page says where it starts and ends, and the nearest airport and station.",
     },
     {
       title: "Deposits and cancelling",
-      text: "A $500 deposit holds your place, and the balance is due 70 days before departure. Cancel more than 70 days out and we refund everything except $150.",
+      text: "A £400 deposit holds your place, and the balance is due 70 days before departure. Cancel more than 70 days out and we refund everything except £120.",
     },
   ],
 };
