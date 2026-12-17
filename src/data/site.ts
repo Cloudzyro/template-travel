@@ -84,7 +84,7 @@ export const tours: Tour[] = [
     ],
     notIncluded: ["Travel to Fort William and home from Portree", "Travel insurance", "Drinks and 2 dinners"],
     itinerary: [
-      { title: "Meet in Fort William", text: "Meet your guide and group at the inn at 5 pm, with a short walk along the loch before dinner.", stay: "Fort William" },
+      { title: "Meet in Fort William", text: "Meet your guide and group at the inn at 5pm, with a short walk along the loch before dinner.", stay: "Fort William" },
       { title: "Into Glen Nevis", text: "Up the glen past the waterfall at Steall, then back along the river to town.", walk: "14 km, 4.5 hours", stay: "Fort William" },
       { title: "The road to the isles", text: "The morning train over the viaduct to Glenfinnan, then a lochside walk to the coast.", walk: "11 km, 3.5 hours", stay: "Arisaig" },
       { title: "Sands of Morar", text: "White beaches and a coast path north to Mallaig, then the afternoon ferry to Skye.", walk: "13 km, 4 hours", stay: "Armadale" },
@@ -121,7 +121,7 @@ export const tours: Tour[] = [
     ],
     notIncluded: ["Flights to and from Italy", "Travel insurance with mountain rescue cover", "Drinks"],
     itinerary: [
-      { title: "Bolzano", text: "Meet at the hotel at 6 pm for a kit check and dinner in the old town.", stay: "Bolzano" },
+      { title: "Bolzano", text: "Meet at the hotel at 6pm for a kit check and dinner in the old town.", stay: "Bolzano" },
       { title: "Up to Alta Badia", text: "Train and local bus into the valley, then a warm-up walk through larch meadows.", walk: "9 km, 3 hours", stay: "Corvara" },
       { title: "Sella pass", text: "A lift to the plateau and a long traverse under the Sella towers.", walk: "15 km, 6 hours", stay: "Corvara" },
       { title: "To the first hut", text: "Through the Puez nature park to a hut at 2,475 m, with the sunset on the walls.", walk: "13 km, 6.5 hours", stay: "Puez hut" },
@@ -158,7 +158,7 @@ export const tours: Tour[] = [
     ],
     notIncluded: ["Flights to and from Portugal", "Travel insurance", "2 dinners"],
     itinerary: [
-      { title: "Peso da Regua", text: "Meet at the hotel at 5 pm, then a short walk to the river for the evening light.", stay: "Peso da Regua" },
+      { title: "Peso da Regua", text: "Meet at the hotel at 5pm, then a short walk to the river for the evening light.", stay: "Peso da Regua" },
       { title: "Terraces to Covelinhas", text: "Up through the schist terraces to a chapel viewpoint, and lunch at a family quinta.", walk: "12 km, 4 hours", stay: "Quinta near Covelinhas" },
       { title: "The Pinhao valley", text: "Along the Pinhao river past old wine presses, with a tasting at the end of the day.", walk: "11 km, 3.5 hours", stay: "Pinhao" },
       { title: "Up to Casal de Loivos", text: "A steady climb to the village balcony over the river bend, then down through olive groves.", walk: "10 km, 4 hours", stay: "Pinhao" },
@@ -194,7 +194,7 @@ export const tours: Tour[] = [
     ],
     notIncluded: ["Flights to and from Japan", "Travel insurance", "Lunches in Kyoto"],
     itinerary: [
-      { title: "Tanabe", text: "Meet at the hotel at 4 pm for a walk to the old shrine and a first dinner together.", stay: "Tanabe" },
+      { title: "Tanabe", text: "Meet at the hotel at 4pm for a walk to the old shrine and a first dinner together.", stay: "Tanabe" },
       { title: "Takijiri to Chikatsuyu", text: "The trail head shrine, then cedar ridges and tea stalls to a hot spring village.", walk: "13 km, 6 hours", stay: "Chikatsuyu" },
       { title: "Into the Kii mountains", text: "Through quiet hamlets to a river valley and a guesthouse with an outdoor bath.", walk: "12 km, 5 hours", stay: "Kawayu Onsen" },
       { title: "Hongu Taisha", text: "The last stretch to the grand shrine, then the giant torii in the rice fields.", walk: "7 km, 3 hours", stay: "Yunomine Onsen" },
@@ -232,7 +232,7 @@ export const tours: Tour[] = [
     ],
     notIncluded: ["Flights to and from Norway", "Travel insurance", "Drinks and 1 dinner"],
     itinerary: [
-      { title: "Bergen", text: "Meet at the hotel at 5 pm and walk up the hill above the harbour before dinner.", stay: "Bergen" },
+      { title: "Bergen", text: "Meet at the hotel at 5pm and walk up the hill above the harbour before dinner.", stay: "Bergen" },
       { title: "Train to Finse", text: "The railway climbs above the tree line to the highest station on the line, and an afternoon walk to the glacier's edge.", walk: "8 km, 3 hours", stay: "Finse" },
       { title: "Across the plateau", text: "A long day on the old navvy road beside the railway, past lakes still edged with snow.", walk: "18 km, 6 hours", stay: "Myrdal lodge" },
       { title: "Down the Flam valley", text: "Hairpins beside a waterfall, then down the green valley to the fjord.", walk: "20 km, 6 hours", stay: "Flam" },
